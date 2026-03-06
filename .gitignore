@@ -10,3 +10,4 @@ allure-report/
 .DS_Store
 data/__pycache__/
 helpers/__pycache__/
+#комент

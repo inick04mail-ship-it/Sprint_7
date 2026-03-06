@@ -9,3 +9,5 @@ COURIER_CREATE_400_MESSAGE = "Недостаточно данных для со�
 COURIER_CREATE_409_MESSAGE = "Этот логин уже используется. Попробуйте другой."
 COURIER_LOGIN_400_MESSAGE = "Недостаточно данных для входа"
 COURIER_LOGIN_404_MESSAGE = "Учетная запись не найдена"
+
+#комент

@@ -74,3 +74,4 @@ class TestCourierLogin:
         with allure.step("Проверка ответа об ошибке"):
             assert response.status_code == 400, f"Ожидался код 400, получен {response.status_code}"
             assert response.json()["message"] == urls.COURIER_LOGIN_400_MESSAGE
+#комент

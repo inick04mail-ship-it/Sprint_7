@@ -65,3 +65,6 @@ def create_courier_and_cleanup():
                 logger.error(f"Не удалось удалить курьера {courier_id}: {delete_response.status_code}")
         except Exception as e:
             logger.error(f"Ошибка при удалении курьера {courier_id}: {e}")
+
+
+            #комент
